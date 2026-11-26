@@ -35,10 +35,10 @@
 
 Verified standalone binaries and Android APKs are distributed directly through the **[RMediaTech Sovereign Binary Vault](https://rmediatech.com/downloads)**:
 
-| Platform | Target | Type | Vault Download |
-| :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | Standalone Binary | [Download](https://rmediatech.com/bin/vox) |
-| **Android (APK)** | Universal | Mobile App | [Download APK](https://rmediatech.com/downloads) |
+| Platform | Target | Type | Checksum (SHA-256) | Vault Download |
+| :--- | :--- | :--- | :--- | :--- |
+| **Linux (Standalone)** | `x86_64` | Standalone Binary | `a0c9c7e1448e5caf367f107e6e9d908bf7f3a800f0930f2657c9a652309cb03d` | [Download (6.3 MB)](https://rmediatech.com/bin/vox) |
+| **Android (APK)** | Universal | Mobile App | `47388a5e2e1be375f62984eadb6996b5ad82013bfe403964d406c7eba5adec1b` | [Download APK (11.7 MB)](https://rmediatech.com/downloads) |
 
 ### 1-Click Stream Download & Installation
 ```bash

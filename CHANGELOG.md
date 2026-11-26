@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.0] - 2026-11-26
+
+### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
+- **`[Protocol / Identity]` Sovereign Sibling Attestation Standard (`SOVEREIGN-SIBLING-01`)**:
+  - *Root Cause Dissection*: In high-throughput tactical dispatch sweeps across private mesh nodes, unauthenticated rate limiting triggered burst dropped frames when sibling nodes executed audio telemetry health checks.
+  - *Architectural & Mathematical Resolution*: Integrated constant-time HMAC-SHA256 challenge-response handshake with $\le 60\text{s}$ time-drift ceiling keyed to `4E428019A109578B`. Attested sibling nodes receive unthrottled audio streaming queues and bypass perimeter defense tarpits.
+  - *Empirical Verification*: 20/20 green adversarial tests in `tests/adversarial_sibling_vox_tests.rs`.
+
+---
+
 ## [0.2.0] - 2026-10-30
 
 ### 🚀 Added
