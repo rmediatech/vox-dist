@@ -3,7 +3,7 @@
 > **Sovereign Push-to-Talk Tactical Bridge, Real-Time Radar & Ephemeral Comms Suite**  
 > *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
 
-[![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/vox-dist/releases/tag/v0.3.0)
+[![Release](https://img.shields.io/badge/Release-v0.4.0-brightgreen.svg)](https://github.com/rmediatech/vox-dist/releases/tag/v0.4.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
@@ -39,7 +39,8 @@ Verified standalone binaries and Android APKs are distributed directly through t
 
 | Platform | Target | Type | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Linux (Standalone)** | `x86_64` | Standalone Binary | `a0c9c7e1448e5caf367f107e6e9d908bf7f3a800f0930f2657c9a652309cb03d` | [Download (6.3 MB)](https://rmediatech.com/bin/vox) |
+| **Linux (Standalone)** | `x86_64` | Standalone Binary | `1b83da685068ec47d4a424a8e36874f56e4c09d39a4f211831599c7c2294b6e6` | [Download (7.9 MB)](https://rmediatech.com/bin/vox) |
+| **Windows (Standalone PE)** | `x86_64` | Standalone Binary | `4e979d1f79beafc47653a68820a0231245181407accec9d8c6710952ec79be8c` | [Download (11 MB)](https://rmediatech.com/bin/vox.exe) |
 | **Android (APK)** | Universal | Mobile App | `47388a5e2e1be375f62984eadb6996b5ad82013bfe403964d406c7eba5adec1b` | [Download APK (11.7 MB)](https://rmediatech.com/downloads) |
 
 ### 1-Click Stream Download & Installation

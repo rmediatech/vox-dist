@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.4.0] - 2026-12-02
+
+### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
+- **Unified `sovereign-telemetry` SST & Dual-Platform Release**:
+  - Wired unified `sovereign-telemetry` SST engine across `vox-core`, `vox-net`, `vox-hud`, `vox-web`, and `vox-audio`.
+  - Compiled and dual-signed standalone Linux (`x86_64`) and Windows (`x86_64`) binaries under `4E428019A109578B`.
+
+---
+
 ## [0.3.0] - 2026-11-26
 
 ### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
