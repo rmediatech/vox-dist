@@ -8,7 +8,7 @@
 [![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-31%2F31%20Passed%20(100%25)-brightgreen.svg)](#)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS-blue.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-blue.svg)](#)
 [![Mobile APK](https://img.shields.io/badge/Android-Direct%20APK-brightgreen.svg)](https://rmediatech.com/downloads)
 [![Provenance](https://img.shields.io/badge/Provenance-GPG%20Signed%20(SOVEREIGN--SIGN--01)-blueviolet.svg)](SOVEREIGN_RELEASE_KEY.asc)
 [![Security Standard](https://img.shields.io/badge/security-AGY--RULE--SOVEREIGN-green.svg)](https://rmediatech.com)
@@ -42,6 +42,8 @@ Verified standalone binaries and Android APKs are distributed directly through t
 | **Linux (Standalone)** | `x86_64` | Standalone Binary | `1b83da685068ec47d4a424a8e36874f56e4c09d39a4f211831599c7c2294b6e6` | [Download (7.9 MB)](https://rmediatech.com/bin/vox) |
 | **Windows (Standalone PE)** | `x86_64` | Standalone Binary | `4e979d1f79beafc47653a68820a0231245181407accec9d8c6710952ec79be8c` | [Download (11 MB)](https://rmediatech.com/bin/vox.exe) |
 | **Android (APK)** | Universal | Mobile App | `47388a5e2e1be375f62984eadb6996b5ad82013bfe403964d406c7eba5adec1b` | [Download APK (11.7 MB)](https://rmediatech.com/downloads) |
+
+> **Platform Scope:** Pre-compiled desktop binaries are provided for **Linux (`x86_64`)** and **Windows (`x86_64`)** only. **No pre-compiled macOS / OS X binaries exist.**
 
 ### Direct Download & Installation (Linux & Windows)
 ```bash
