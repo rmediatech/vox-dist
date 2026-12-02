@@ -43,41 +43,56 @@ Verified standalone binaries and Android APKs are distributed directly through t
 | **Windows (Standalone PE)** | `x86_64` | Standalone Binary | `4e979d1f79beafc47653a68820a0231245181407accec9d8c6710952ec79be8c` | [Download (11 MB)](https://rmediatech.com/bin/vox.exe) |
 | **Android (APK)** | Universal | Mobile App | `47388a5e2e1be375f62984eadb6996b5ad82013bfe403964d406c7eba5adec1b` | [Download APK (11.7 MB)](https://rmediatech.com/downloads) |
 
-### 1-Click Stream Download & Installation
+### Direct Download & Installation (Linux & Windows)
 ```bash
-# 1-Click Stream Install
-curl -sSL https://rmediatech.com/install/vox | sh
-
-# Or Direct Binary Download
-curl -sSL https://rmediatech.com/bin/vox -o vox
+# Linux (x86_64)
+curl -sSL https://github.com/rmediatech/vox-dist/releases/download/v0.4.0/vox-v0.4.0-linux-x86_64 -o vox
 chmod +x vox
+```
+
+```powershell
+# Windows (x86_64 Standalone PE — PowerShell)
+Invoke-WebRequest -Uri "https://github.com/rmediatech/vox-dist/releases/download/v0.4.0/vox-v0.4.0-windows-x86_64.exe" -OutFile "vox.exe"
+Get-FileHash .\vox.exe -Algorithm SHA256
 ```
 
 ### Cryptographic Provenance Verification (`SOVEREIGN-SIGN-01`)
 All releases are cryptographically sealed by `Rick Walker (Sovereign Release Signing Key) <rick@rmediatech.com>` (Key ID: `4E428019A109578B`):
 
 ```bash
-# Import Public Key
-curl -sSL https://rmediatech.com/SOVEREIGN_RELEASE_KEY.asc | gpg --import
-
-# Verify Detached OpenPGP Signature
-curl -sSL https://rmediatech.com/signatures/vox -o vox.asc
-gpg --verify vox.asc vox
+# Import Public Key & Verify Master Checksum Manifest
+curl -sSL https://github.com/rmediatech/vox-dist/releases/download/v0.4.0/SOVEREIGN_RELEASE_KEY.asc | gpg --import
+curl -sSL https://github.com/rmediatech/vox-dist/releases/download/v0.4.0/SHA256SUMS -o SHA256SUMS
+curl -sSL https://github.com/rmediatech/vox-dist/releases/download/v0.4.0/SHA256SUMS.asc -o SHA256SUMS.asc
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 ---
 
 ## 🚀 Quickstart
 
+### Linux
 ```bash
 # Start standalone Vox communications hub
-vox serve --port 8080
+./vox serve --port 8080
 
 # Join ephemeral tactical channel
-vox join --channel tactical-alpha
+./vox join --channel tactical-alpha
 
 # Run self-check audit
-vox check
+./vox check
+```
+
+### Windows (PowerShell)
+```powershell
+# Start standalone Vox communications hub
+.\vox.exe serve --port 8080
+
+# Join ephemeral tactical channel
+.\vox.exe join --channel tactical-alpha
+
+# Run self-check audit
+.\vox.exe check
 ```
 
 ---
