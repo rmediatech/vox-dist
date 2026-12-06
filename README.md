@@ -5,7 +5,6 @@
 
 [![Release](https://img.shields.io/badge/Release-v0.4.0-brightgreen.svg)](https://github.com/rmediatech/vox-dist/releases/tag/v0.4.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
-[![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-31%2F31%20Passed%20(100%25)-brightgreen.svg)](#)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-blue.svg)](#)
@@ -106,13 +105,9 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 
 ---
 
-## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+## 🔐 Tamper-Evident Provenance & Authenticated Ingress
 
-Every compiled `vox` release binary and Android APK embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When Vox nodes and mobile operators connect to Citadel relays (`phylax`, `propylea`, `vigil`, `optic`):
-
-* **Privileged Tactical Comms**: Sibling clients execute a constant-time HMAC-SHA256 handshake ($\le 60$s anti-replay window) to unlock zero-jitter audio pipes and unthrottled SFU data channels.
-* **Autonomous Fleet Governance**: Governed locally and across nodes via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI for instant node authorization, quarantine, or revocation.
-
+Every release binary is built deterministically with embedded cryptographic build provenance and dual-signed (`SHA256SUMS` + OpenPGP) so operators can verify binary authenticity before execution. Service-to-service endpoints support constant-time HMAC-authenticated ingress with anti-replay protection.
 ---
 
 ## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
@@ -131,7 +126,7 @@ We permanently reject superficial mocks. `vox` is tempered across a **Tri-Dimens
    - Resilient against abrupt cellular to Wi-Fi roaming drops, high UDP packet loss, burst network jitter, and dynamic audio device disconnection.
 
 ```bash
-# Verify cryptographic provenance canary via Aletheia
+# Verify cryptographic release provenance
 $ aletheia scan /path/to/vox
 
 # Verify detached OpenPGP signature
