@@ -41,7 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - **Autonomous Error Interception**: Client-side interception of `ACCESS_DENIED` errors, prompting operators for the required squad passkey without dropping UI context.
   - **Clean WebSocket Teardown**: RFC 6455 policy close frame delivery upon unauthorized connection attempts.
 - **Robustness & Buffer Protection (`vox-net`)**:
-  - Hardened WebSocket broadcast consumers against `tokio::sync::broadcast::error::RecvError::Lagged` buffer overflows in compliance with `SOVEREIGN-ROSTER-SST-01`.
+  - Hardened WebSocket broadcast consumers against async broadcast lag events buffer overflows in compliance with `SOVEREIGN-ROSTER-SST-01`.
 - **Adversarial Crucible Test Battery (`POC TDD+++++`)**:
   - `adversarial_room_lease_crucible_tests.rs`: Multi-client collision race conditions, wrong PIN rejection, host nuke verification, and 0ms memory reclamation.
   - `adversarial_web_lease_tests.rs`: Full end-to-end live loopback WebSocket test verifying passkey authorization, host assignment, and mission termination.
@@ -55,4 +55,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Flight-Recorder Telemetry HUD**: Rolling jitter, RTT, and bitrate telemetry with SHA-256 session integrity receipts.
 - **Laser Telestrator**: Phosphorescent real-time cursor trails over WebRTC DataChannels.
 - **Ephemeral Burner Rooms**: In-memory signaling hub with zero persistent disk tracking.
-- **100% Zero-Cloud Autonomy**: Single static Musl binary deployment.
+- **100% Zero-Cloud Autonomy**: Single static Linux binary deployment.

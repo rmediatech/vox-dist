@@ -1,7 +1,7 @@
 # 🎙️ Vox (`vox-dist`) — Official Distribution & Verification Hub
 
 > **Sovereign Push-to-Talk Tactical Bridge, Real-Time Radar & Ephemeral Comms Suite**  
-> *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
+> *Zero cloud dependencies • Memory-safe native engine • Static standalone native binary • 100% Adversarial TDD Tested*
 
 [![Release](https://img.shields.io/badge/Release-v0.4.0-brightgreen.svg)](https://github.com/rmediatech/vox-dist/releases/tag/v0.4.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
@@ -21,14 +21,14 @@
 
 ## 🏛️ Overview
 
-**Vox** is an enterprise-grade, zero-cloud tactical push-to-talk communications suite and real-time audio hub written in 100% safe Rust. Designed for lone operators, tactical responders, and privacy-conscious teams, Vox delivers instant sub-millisecond voice dispatch, ephemeral throwaway burner rooms, and zero digital footprints.
+**Vox** is an enterprise-grade, zero-cloud tactical push-to-talk communications suite and real-time audio hub built as a 100% memory-safe native engine. Designed for lone operators, tactical responders, and privacy-conscious teams, Vox delivers instant sub-millisecond voice dispatch, ephemeral throwaway burner rooms, and zero digital footprints.
 
 ### Core Capabilities
 * **Tactical Push-to-Talk (PTT)**: Hardware hotkey triggering with a smooth 150ms audio release tail and authentic Nextel-style audio cues.
 * **Authoritative Ephemeral Burner Rooms**: 1-click throwaway rooms that exist strictly in volatile memory and automatically purge upon vacancy with zero database traces.
 * **Flight-Recorder Telemetry HUD**: Real-time pilot-grade packet health telemetry with cryptographic SHA-256 session receipts compatible with `sovereign-ledger`.
 * **Laser-Pointer Telestrator**: Interactive real-time cursor trails streamed over WebRTC DataChannels, allowing peers to collaboratively highlight and draw without screen-share lag.
-* **Single Standalone Static Binary & Android APK**: Pure Musl static executable for servers/workstations, paired with a companion zero-cloud Android app.
+* **Single Standalone Static Binary & Android APK**: Pure static standalone executable for servers/workstations, paired with a companion zero-cloud Android app.
 
 ---
 
